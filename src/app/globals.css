@@ -789,6 +789,41 @@
   background: linear-gradient(110deg, rgba(15, 26, 46, 0.92), rgba(15, 26, 46, 0.54)), url("/assets/top-imobiliaria/regions/gama.jpg") center/cover no-repeat;
 }
 
+.regions-index-hero {
+  background: #10213f;
+  color: #fff;
+  padding: 5.75rem 1.5rem 3.5rem;
+}
+
+.regions-index-hero-inner {
+  max-width: 72rem;
+  margin: 0 auto;
+}
+
+.regions-index-kicker {
+  margin: 0 0 0.65rem;
+  color: #ff4a4a;
+  font-size: 0.77rem;
+  font-weight: 800;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.regions-index-hero h1 {
+  max-width: 44rem;
+  margin: 0;
+  font-size: 2.75rem;
+  line-height: 1.08;
+}
+
+.regions-index-hero p:not(.regions-index-kicker) {
+  max-width: 48rem;
+  margin: 1.1rem 0 0;
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+
 .region-page--nucleo-bandeirante .region-hero {
   background: linear-gradient(110deg, rgba(15, 26, 46, 0.92), rgba(15, 26, 46, 0.54)), url("/assets/top-imobiliaria/regions/nucleo-bandeirante.jpg") center/cover no-repeat;
 }

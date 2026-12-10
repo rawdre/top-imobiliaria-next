@@ -7,6 +7,10 @@ import { getPropertyAbsoluteUrl } from "@/lib/property-urls";
 const SITE_URL = "https://www.topimobiliaria.com";
 const PUBLIC_DIR = join(process.cwd(), "public");
 
+// Property availability is managed in Supabase. Regenerate the sitemap often
+// enough that listings deactivated in the admin do not remain sitemap entries.
+export const revalidate = 300;
+
 const INDEXABLE_HTML_ROUTES = new Set([
   "/blog-index.html",
   "/blog-administracao-completa.html",
@@ -55,6 +59,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       lastModified: now,
       changeFrequency: "daily",
       priority: 0.95,
+    },
+    {
+      url: `${SITE_URL}/regioes`,
+      lastModified: now,
+      changeFrequency: "weekly",
+      priority: 0.92,
     },
     {
       url: `${SITE_URL}/regioes/aguas-claras`,
